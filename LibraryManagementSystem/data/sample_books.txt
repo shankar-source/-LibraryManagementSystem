@@ -1,0 +1,18 @@
+# Sample Books Data for Library Management System
+# Format: ISBN|Title|Author|Category|Publisher|Pages|Description
+
+978-0134685991|Effective Java|Joshua Bloch|Programming|Addison-Wesley|412|Best practices for the Java programming language
+978-0596009205|Head First Design Patterns|Eric Freeman|Programming|O'Reilly Media|694|A brain-friendly guide to design patterns
+978-0132350884|Clean Code|Robert C. Martin|Programming|Prentice Hall|464|A handbook of agile software craftsmanship
+978-0201633610|Design Patterns|Gang of Four|Programming|Addison-Wesley|395|Elements of reusable object-oriented software
+978-0307887894|The Lean Startup|Eric Ries|Business|Crown Business|336|How today's entrepreneurs use continuous innovation
+978-1449331818|Learning JavaScript|Ethan Brown|Programming|O'Reilly Media|388|JavaScript essentials for modern application development
+978-0321751041|Don't Make Me Think|Steve Krug|Design|New Riders|216|A common sense approach to web usability
+978-0596517748|JavaScript: The Good Parts|Douglas Crockford|Programming|O'Reilly Media|176|Unearthing the excellence in JavaScript
+978-0134494166|The Clean Coder|Robert C. Martin|Programming|Prentice Hall|256|A code of conduct for professional programmers
+978-0321965516|Don't Make Me Think Revisited|Steve Krug|Design|New Riders|216|A common sense approach to web and mobile usability
+978-1617294136|Spring in Action|Craig Walls|Programming|Manning Publications|520|Covers Spring 5 and Spring Boot 2
+978-0321356683|Effective C++|Scott Meyers|Programming|Addison-Wesley|320|55 specific ways to improve your programs and designs
+978-0596805524|Web Design in a Nutshell|Jennifer Niederst Robbins|Design|O'Reilly Media|594|A desktop quick reference
+978-1449367619|Designing Data-Intensive Applications|Martin Kleppmann|Technology|O'Reilly Media|616|The big ideas behind reliable, scalable systems
+978-0134757599|Refactoring|Martin Fowler|Programming|Addison-Wesley|448|Improving the design of existing code
